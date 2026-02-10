@@ -1,0 +1,7 @@
+# Binaries
+main
+hello-cli
+*.exe
+
+# OS junk
+.DS_Store
